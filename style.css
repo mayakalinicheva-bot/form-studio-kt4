@@ -167,3 +167,15 @@ h1 { font-size: 6vw; font-weight: 600; }
   .service-layout { flex-direction: column; gap: 35px; }
   .service-info, .service-layout img { width: 100%; }
 }
+
+/* Расширенные разделы и галереи */
+.six-list .deliverable { width: 31%; flex-direction: column; gap: 20px; }
+.gallery-three { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 50px 3%; margin-top: 48px; }
+.gallery-three .project-card { width: 31%; }
+@media (max-width: 900px) {
+  .six-list .deliverable, .gallery-three .project-card { width: 48%; }
+}
+@media (max-width: 600px) {
+  .six-list .deliverable, .gallery-three .project-card { width: 100%; }
+  .gallery-three { flex-direction: column; gap: 36px; }
+}

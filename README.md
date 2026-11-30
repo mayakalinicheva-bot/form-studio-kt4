@@ -25,3 +25,7 @@ HTML5 и CSS3 без библиотек, сборщиков и JavaScript. Flexb
 - `website.jpg` — Lewis Keegan, [образовательный сайт на экране](https://unsplash.com/photos/a-computer-screen-with-a-web-page-on-it-XUXfZY4dOT4).
 - `packaging.jpg` — Sticker it, [коробка с наклейкой](https://unsplash.com/photos/a-box-with-a-label-on-it-E_dvFxEX9XU).
 - `posters.jpg` — moniek van rosse, [афиши на стене](https://unsplash.com/photos/wall-covered-with-various-posters-and-flyers-JyZ9CTBLHcI).
+
+## Собственные учебные макеты
+
+В папке `assets/` находятся восемь SVG-макетов, созданных для этого учебного сайта без генерации изображений: `identity-study.svg`, `palette-study.svg`, `web-study.svg`, `mobile-study.svg`, `pack-study.svg`, `label-study.svg`, `poster-study.svg` и `print-study.svg`. «Лист» и «Город и сад» — вымышленные учебные концепции, не коммерческие заказы. Исходные рисунки включены в проект.

@@ -118,3 +118,22 @@ h1 { font-size: 6vw; font-weight: 600; }
   .footer-main { flex-wrap: wrap; }
   .footer-main .logo { width: 100%; }
 }
+
+/* Дополнительные страницы */
+.menu a[aria-current="page"], .footer-menu a[aria-current="page"] { color: #f15a38; }
+.text-link { display: inline-block; margin-top: 28px; font-size: 14px; font-weight: 600; border-bottom: 1px solid #111; padding-bottom: 5px; }
+.text-link:hover { color: #f15a38; border-color: #f15a38; }
+.page-intro h1 { font-size: 56px; }
+.page-lead { max-width: 550px; margin-top: 30px; font-size: 18px; }
+.service-details { margin-top: 0; }
+.service-details h2 { font-size: 28px; margin: 28px 0 16px; }
+.service-details h3 { font-size: 16px; margin: 30px 0 12px; }
+.detail-list { list-style: disc; padding-left: 20px; font-size: 14px; line-height: 1.8; }
+.gallery-note { max-width: 700px; margin-bottom: 40px; color: #666; font-size: 14px; }
+.project-card .number { margin-top: 14px; }
+.project-card .number + h3 { border-top: 0; margin-top: 0; padding-top: 8px; }
+@media (max-width: 600px) {
+  .menu { flex-wrap: wrap; gap: 0 14px; }
+  .page-intro h1 { font-size: 38px; }
+  .service-details { margin-top: 0; }
+}
